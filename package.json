@@ -1,0 +1,12 @@
+{
+  "name": "cookingmetrics-chatgpt-ads-pixel-gtm",
+  "version": "0.1.0-alpha.1",
+  "private": true,
+  "license": "Apache-2.0",
+  "scripts": {
+    "test": "node --test tests/*.test.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
